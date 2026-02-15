@@ -1,0 +1,163 @@
+.upload-container {
+  margin-bottom: 24px;
+}
+
+.upload-zone {
+  border: 2px dashed var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 48px 32px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  background: var(--color-card);
+}
+
+.upload-zone.compact {
+  padding: 20px 24px;
+}
+
+.upload-zone.compact .upload-prompt {
+  flex-direction: row;
+  gap: 12px;
+  align-items: center;
+}
+
+.upload-zone:hover {
+  border-color: var(--color-primary-light);
+  background: var(--color-card-hover);
+}
+
+.upload-zone.dragging {
+  border-color: var(--color-primary-light);
+  background: var(--color-primary-subtle);
+  border-style: solid;
+  transform: scale(1.01);
+}
+
+.upload-zone.uploading {
+  cursor: default;
+  border-color: var(--color-primary-light);
+  background: var(--color-primary-subtle);
+}
+
+.upload-icon {
+  color: var(--color-primary-light);
+  margin-bottom: 12px;
+}
+
+.compact .upload-icon {
+  margin-bottom: 0;
+}
+
+.upload-text-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.upload-text {
+  font-size: 15px;
+  color: var(--color-text);
+}
+
+.browse-link {
+  color: var(--color-primary-light);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.upload-hint {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.upload-progress {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  justify-content: center;
+}
+
+.upload-progress-text {
+  text-align: left;
+}
+
+.upload-status {
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.upload-substatus {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  margin-top: 2px;
+}
+
+.spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary-light);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  flex-shrink: 0;
+}
+
+.upload-prompt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* File history chips */
+.file-history {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+
+.file-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  background: var(--color-card);
+  color: var(--color-text-secondary);
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  transition: all var(--transition);
+}
+
+.file-chip:hover {
+  border-color: var(--color-primary-light);
+}
+
+.file-chip-icon {
+  display: flex;
+  color: var(--color-primary-light);
+}
+
+.file-chip-count {
+  color: var(--color-text-muted);
+  font-size: 11px;
+}
+
+.file-chip-remove {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  display: flex;
+  padding: 2px;
+  border-radius: 50%;
+  transition: all var(--transition);
+}
+
+.file-chip-remove:hover {
+  color: var(--color-danger);
+  background: var(--color-danger-light);
+}
